@@ -1,0 +1,8 @@
+url: https://github.com/micookie2/dsh-coding-plan-quota
+name: micookie2/dsh-coding-plan-quota
+category: usage
+tarball: https://github.com/micookie2/dsh-coding-plan-quota/releases/download/v0.1.15/dsh-coding-plan-quota-0.1.15.tgz
+icon: https://raw.githubusercontent.com/micookie2/dsh-coding-plan-quota/main/docs/icon-256.png
+description:
+  zh: "在 DSH 右侧停靠面板统一查看智谱 GLM、MiniMax、Kimi Code、OpenCode Go 与火山方舟 Coding Plan 的剩余额度：以剩余比例与重置时间为主视图，可全局切换为显示已用量；支持多账号管理、每账号独立的自动刷新间隔、复用 DSH 已配置的模型账号凭据（凭据不下发到浏览器），并可保存前先「测试获取」预览额度。"
+  en: "Quota dashboard for GLM, MiniMax, Kimi Code, OpenCode Go and Volcengine Coding Plans in the DSH right sidebar: remaining percentage and reset time up front, with a global switch to show the consumed share instead. Supports multi-account management, a per-account refresh interval, reuse of credentials already configured for DSH model accounts (credentials never reach the browser), and a dry-run fetch that previews the quota before saving."
